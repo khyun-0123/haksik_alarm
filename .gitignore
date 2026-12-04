@@ -4,3 +4,7 @@ __pycache__/
 *.pem
 credentials.json
 token.json
+
+# 실행할 때 생기는 식단 이미지·셀 이미지
+*.png
+!docs/*.png

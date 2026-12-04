@@ -1,8 +1,8 @@
 import os
 import discord
-import haksik_test
+import haksik_ocr
 from discord.ext import commands
-from haksik_test import get_output
+from haksik_ocr import get_output
 
 output = get_output()
 
